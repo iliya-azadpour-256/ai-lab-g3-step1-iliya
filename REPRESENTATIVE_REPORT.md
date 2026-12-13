@@ -13,9 +13,9 @@
 
 | ردیف | نام و نام خانوادگی | نقش در تیم | محیط اجرا | کار انجام‌شده در گام اول | لینک مخزن GitHub شخصی |
 | :---: | :--- | :--- | :---: | :--- | :--- |
-| ۱ | **ایلیا آزادپور** | **نماینده و طراحی** | VS Code / Jupyter | تعریف مسئله، PEAS و ویژگی‌های محیط + هماهنگی گزارش | `https://github.com/iliya-azadpour/ai-lab-g3-step1-iliya` |
-| ۲ | **سپهر صابری** | **کدنویسی** | Anaconda / Python | توسعه کد کلاسی به شبکه ۲ بعدی شهری و پیاده‌سازی عملگرها | `https://github.com/sepehr-saberi/ai-lab-g3-step1-sepehr` |
-| ۳ | **قاعدیان** | **داده و ارزیابی** | Google Colab | تست محیط (`check_env`)، اجرای ۱۰۰ باره و رسم نمودارها | `https://github.com/alimghaedyan/ai-lab-g3-step2-ghaedian` |
+| ۱ | **ایلیا آزادپور** | **نماینده و طراحی** | VS Code / Jupyter | تعریف مسئله، PEAS و ویژگی‌های محیط + هماهنگی گزارش | `https://github.com/iliya-azadpour-256/ai-lab-g3-step1-iliya` |
+| ۲ | **سپهر صابری** | **کدنویسی** | Anaconda / Python | توسعه کد کلاسی به شبکه ۲ بعدی شهری و پیاده‌سازی عملگرها | `https://github.com/sepehrsaberi005/ai-lab-g3-step1-sepehr` |
+| ۳ | **قاعدیان** | **داده و ارزیابی** | Google Colab | تست محیط (`check_env`)، اجرای ۱۰۰ باره و رسم نمودارها | `https://github.com/alimghaedyan/ai-lab-g3-step4-ghaedian` |
 | ۴ | **سینا محمد پورپورانی** | **مستندسازی** | VS Code | نگارش مستندات README، تحلیل جامع ۳ ریسک در `notes/risks.md` | `https://github.com/sinamp00/ai-lab-g3-step1-sina` |
 
 ---
